@@ -1,6 +1,6 @@
 # Paper trading leaderboard (FAKE money)
 
-**Updated Sat Nov 28, 4:30 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1714 windows, 40119 settled trades, 322 waiting for results. Coins: BTC, ETH, SOL, XRP.
+**Updated Sat Nov 28, 4:35 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1714 windows, 40123 settled trades, 318 waiting for results. Coins: BTC, ETH, SOL, XRP.
 
 Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min window opens at the real Polymarket order-book price, with Polymarket's real fee, settled by Polymarket's official result.
 
@@ -12,18 +12,18 @@ Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min
 | reversal_60m_0.30pct | 3264 | 51.2 | 50.9 | $-1391.28 | -4.3% | $-391.28 | -2.5 | done | losing for real |
 | value_ev5 | 3041 | 40.1 | 40.9 | $-1798.44 | -5.9% | $-798.44 | -2.8 | done | losing for real |
 | momentum_60m_0.30pct | 3264 | 48.8 | 49.2 | $-1852.24 | -5.7% | $-852.24 | -3.2 | done | losing for real |
-| trend_filter | 2333 | 48.3 | 50.3 | $-2183.48 | -9.4% | $-1183.48 | -4.6 | done | losing for real |
+| trend_filter | 2334 | 48.2 | 50.3 | $-2193.48 | -9.4% | $-1193.48 | -4.7 | done | losing for real |
 | momentum_15m_0.10pct | 3927 | 49.2 | 50.2 | $-2369.34 | -6.0% | $-1369.34 | -3.8 | done | losing for real |
-| coinflip | 5818 | 50.1 | 49.9 | $-2382.66 | -4.1% | $-1382.66 | -3.1 | done | losing for real |
-| always_up | 5818 | 48.3 | 49.0 | $-3598.48 | -6.2% | $-2598.48 | -4.7 | done | losing for real |
-| momentum_5m_0.00pct | 5818 | 50.2 | 51.3 | $-3619.59 | -6.2% | $-2619.59 | -4.9 | done | losing for real |
+| coinflip | 5819 | 50.1 | 49.9 | $-2392.66 | -4.1% | $-1392.66 | -3.1 | done | losing for real |
+| always_up | 5819 | 48.3 | 49.0 | $-3589.34 | -6.2% | $-2589.34 | -4.7 | done | losing for real |
+| momentum_5m_0.00pct | 5819 | 50.2 | 51.3 | $-3629.59 | -6.2% | $-2629.59 | -4.9 | done | losing for real |
 
 ## By coin (all strategies)
 
 | Coin | Trades | Win % | Break-even % | P&L |
 |---|---|---|---|---|
 | BTC | 10946 | 47.9 | 48.5 | $-6359.66 |
-| ETH | 11863 | 47.8 | 47.5 | $-6338.65 |
+| ETH | 11867 | 47.8 | 47.5 | $-6359.51 |
 | SOL | 8627 | 48.3 | 48.4 | $-4336.33 |
 | XRP | 8683 | 48.1 | 48.2 | $-5247.90 |
 
