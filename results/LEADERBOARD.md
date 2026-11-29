@@ -1,6 +1,6 @@
 # Paper trading leaderboard (FAKE money)
 
-**Updated Sun Nov 29, 2:45 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1803 windows, 41271 settled trades, 371 waiting for results. Coins: BTC, ETH, SOL, XRP.
+**Updated Sun Nov 29, 2:50 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1803 windows, 41277 settled trades, 365 waiting for results. Coins: BTC, ETH, SOL, XRP.
 
 Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min window opens at the real Polymarket order-book price, with Polymarket's real fee, settled by Polymarket's official result.
 
@@ -13,17 +13,17 @@ Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min
 | value_ev5 | 3157 | 40.0 | 41.0 | $-1908.12 | -6.0% | $-908.12 | -2.9 | done | losing for real |
 | momentum_60m_0.30pct | 3334 | 48.7 | 49.2 | $-1990.58 | -6.0% | $-990.58 | -3.4 | done | losing for real |
 | trend_filter | 2383 | 48.1 | 50.2 | $-2277.47 | -9.6% | $-1277.47 | -4.8 | done | losing for real |
-| coinflip | 5996 | 50.2 | 49.8 | $-2293.56 | -3.8% | $-1293.56 | -3.0 | done | losing for real |
+| coinflip | 5998 | 50.2 | 49.8 | $-2296.96 | -3.8% | $-1296.96 | -3.0 | done | losing for real |
 | momentum_15m_0.10pct | 4023 | 49.3 | 50.2 | $-2398.76 | -6.0% | $-1398.76 | -3.8 | done | losing for real |
-| always_up | 5996 | 48.4 | 49.0 | $-3612.02 | -6.0% | $-2612.02 | -4.6 | done | losing for real |
-| momentum_5m_0.00pct | 5996 | 50.1 | 51.2 | $-3822.70 | -6.4% | $-2822.70 | -5.1 | done | losing for real |
+| always_up | 5998 | 48.3 | 49.0 | $-3632.02 | -6.1% | $-2632.02 | -4.6 | done | losing for real |
+| momentum_5m_0.00pct | 5998 | 50.1 | 51.2 | $-3842.70 | -6.4% | $-2842.70 | -5.1 | done | losing for real |
 
 ## By coin (all strategies)
 
 | Coin | Trades | Win % | Break-even % | P&L |
 |---|---|---|---|---|
-| BTC | 11492 | 47.8 | 48.4 | $-6711.35 |
-| ETH | 12469 | 47.8 | 47.4 | $-6549.44 |
+| BTC | 11495 | 47.8 | 48.4 | $-6741.35 |
+| ETH | 12472 | 47.8 | 47.4 | $-6562.84 |
 | SOL | 8627 | 48.3 | 48.4 | $-4336.33 |
 | XRP | 8683 | 48.1 | 48.2 | $-5247.90 |
 
