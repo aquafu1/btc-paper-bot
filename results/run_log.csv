@@ -3597,3 +3597,4 @@ run_at_utc,note
 2026-11-29T08:35:00+00:00,"settled 8, waiting 305"
 2026-11-29T08:45:20+00:00,"settled 7, waiting 319; entered 2:45 AM window (20s in): btc 7, eth 10, sol 7, xrp 5"
 2026-11-29T08:50:00+00:00,"settled 9, waiting 310"
+2026-11-29T09:00:20+00:00,"settled 8, waiting 321; entered 3:00 AM window (20s in): btc 8, eth 10, sol 7, xrp 9"
