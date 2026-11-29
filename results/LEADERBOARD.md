@@ -1,29 +1,29 @@
 # Paper trading leaderboard (FAKE money)
 
-**Updated Sat Nov 28, 6:30 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1722 windows, 40205 settled trades, 349 waiting for results. Coins: BTC, ETH, SOL, XRP.
+**Updated Sat Nov 28, 6:35 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1722 windows, 40213 settled trades, 341 waiting for results. Coins: BTC, ETH, SOL, XRP.
 
 Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min window opens at the real Polymarket order-book price, with Polymarket's real fee, settled by Polymarket's official result.
 
 | Strategy | Trades | Win % | Break-even % | P&L | ROI | Bankroll | z | Hits 200 | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| value_ev20 | 874 | 33.8 | 35.2 | $-765.97 | -8.8% | $234.03 | -2.0 | done | can't tell from luck |
-| reversal_15m_0.10pct | 3929 | 50.8 | 49.9 | $-1045.59 | -2.7% | $-45.59 | -1.7 | done | can't tell from luck |
-| value_ev10 | 2050 | 38.0 | 39.0 | $-1321.41 | -6.4% | $-321.41 | -2.4 | done | losing for real |
+| value_ev20 | 875 | 33.7 | 35.2 | $-775.97 | -8.9% | $224.03 | -2.0 | done | losing for real |
+| reversal_15m_0.10pct | 3930 | 50.7 | 49.9 | $-1055.59 | -2.7% | $-55.59 | -1.7 | done | can't tell from luck |
+| value_ev10 | 2051 | 37.9 | 39.0 | $-1331.41 | -6.5% | $-331.41 | -2.4 | done | losing for real |
 | reversal_60m_0.30pct | 3266 | 51.1 | 50.9 | $-1411.28 | -4.3% | $-411.28 | -2.5 | done | losing for real |
 | momentum_60m_0.30pct | 3266 | 48.9 | 49.2 | $-1837.21 | -5.6% | $-837.21 | -3.2 | done | losing for real |
-| value_ev5 | 3053 | 40.0 | 40.9 | $-1854.50 | -6.1% | $-854.50 | -2.8 | done | losing for real |
+| value_ev5 | 3054 | 40.0 | 40.9 | $-1864.50 | -6.1% | $-864.50 | -2.9 | done | losing for real |
 | trend_filter | 2336 | 48.3 | 50.3 | $-2176.85 | -9.3% | $-1176.85 | -4.6 | done | losing for real |
-| momentum_15m_0.10pct | 3929 | 49.2 | 50.2 | $-2370.63 | -6.0% | $-1370.63 | -3.8 | done | losing for real |
-| coinflip | 5834 | 50.1 | 49.8 | $-2410.79 | -4.1% | $-1410.79 | -3.2 | done | losing for real |
-| always_up | 5834 | 48.3 | 49.0 | $-3619.23 | -6.2% | $-2619.23 | -4.7 | done | losing for real |
-| momentum_5m_0.00pct | 5834 | 50.2 | 51.3 | $-3637.89 | -6.2% | $-2637.89 | -4.9 | done | losing for real |
+| momentum_15m_0.10pct | 3930 | 49.3 | 50.2 | $-2363.47 | -6.0% | $-1363.47 | -3.8 | done | losing for real |
+| coinflip | 5835 | 50.1 | 49.8 | $-2403.62 | -4.1% | $-1403.62 | -3.2 | done | losing for real |
+| always_up | 5835 | 48.3 | 49.0 | $-3629.23 | -6.2% | $-2629.23 | -4.7 | done | losing for real |
+| momentum_5m_0.00pct | 5835 | 50.2 | 51.3 | $-3630.72 | -6.2% | $-2630.72 | -4.9 | done | losing for real |
 
 ## By coin (all strategies)
 
 | Coin | Trades | Win % | Break-even % | P&L |
 |---|---|---|---|---|
 | BTC | 10984 | 47.9 | 48.5 | $-6483.19 |
-| ETH | 11911 | 47.8 | 47.5 | $-6383.94 |
+| ETH | 11919 | 47.8 | 47.5 | $-6412.44 |
 | SOL | 8627 | 48.3 | 48.4 | $-4336.33 |
 | XRP | 8683 | 48.1 | 48.2 | $-5247.90 |
 
