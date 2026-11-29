@@ -1,6 +1,6 @@
 # Paper trading leaderboard (FAKE money)
 
-**Updated Sun Nov 29, 4:35 AM CT.** Running since Tue Nov 10, 3:15 PM CT: 1762 windows, 40689 settled trades, 356 waiting for results. Coins: BTC, ETH, SOL, XRP.
+**Updated Sun Nov 29, 4:45 AM CT.** Running since Tue Nov 10, 3:15 PM CT: 1763 windows, 40692 settled trades, 375 waiting for results. Coins: BTC, ETH, SOL, XRP.
 
 Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min window opens at the real Polymarket order-book price, with Polymarket's real fee, settled by Polymarket's official result.
 
@@ -13,16 +13,16 @@ Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min
 | value_ev5 | 3105 | 40.2 | 40.9 | $-1746.72 | -5.6% | $-746.72 | -2.7 | done | losing for real |
 | momentum_60m_0.30pct | 3288 | 48.9 | 49.2 | $-1801.89 | -5.5% | $-801.89 | -3.1 | done | losing for real |
 | trend_filter | 2354 | 48.3 | 50.3 | $-2180.52 | -9.3% | $-1180.52 | -4.6 | done | losing for real |
-| coinflip | 5915 | 50.2 | 49.9 | $-2304.29 | -3.9% | $-1304.29 | -3.0 | done | losing for real |
+| coinflip | 5916 | 50.2 | 49.9 | $-2293.14 | -3.9% | $-1293.14 | -3.0 | done | losing for real |
 | momentum_15m_0.10pct | 3964 | 49.3 | 50.2 | $-2341.78 | -5.9% | $-1341.78 | -3.8 | done | losing for real |
-| always_up | 5915 | 48.3 | 49.0 | $-3589.71 | -6.1% | $-2589.71 | -4.6 | done | losing for real |
-| momentum_5m_0.00pct | 5915 | 50.1 | 51.3 | $-3784.39 | -6.4% | $-2784.39 | -5.1 | done | losing for real |
+| always_up | 5916 | 48.3 | 49.0 | $-3599.71 | -6.1% | $-2599.71 | -4.6 | done | losing for real |
+| momentum_5m_0.00pct | 5916 | 50.1 | 51.3 | $-3794.39 | -6.4% | $-2794.39 | -5.1 | done | losing for real |
 
 ## By coin (all strategies)
 
 | Coin | Trades | Win % | Break-even % | P&L |
 |---|---|---|---|---|
-| BTC | 11202 | 47.9 | 48.5 | $-6270.05 |
+| BTC | 11205 | 47.9 | 48.5 | $-6278.90 |
 | ETH | 12177 | 47.8 | 47.5 | $-6368.58 |
 | SOL | 8627 | 48.3 | 48.4 | $-4336.33 |
 | XRP | 8683 | 48.1 | 48.2 | $-5247.90 |
