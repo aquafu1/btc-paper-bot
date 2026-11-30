@@ -1,6 +1,6 @@
 # Paper trading leaderboard (FAKE money)
 
-**Updated Sun Nov 29, 6:35 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1818 windows, 41524 settled trades, 446 waiting for results. Coins: BTC, ETH, SOL, XRP.
+**Updated Sun Nov 29, 6:45 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1819 windows, 41524 settled trades, 449 waiting for results. Coins: BTC, ETH, SOL, XRP.
 
 Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min window opens at the real Polymarket order-book price, with Polymarket's real fee, settled by Polymarket's official result.
 
