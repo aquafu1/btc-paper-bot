@@ -1,6 +1,6 @@
 # Paper trading leaderboard (FAKE money)
 
-**Updated Sun Nov 29, 10:15 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1833 windows, 41730 settled trades, 415 waiting for results. Coins: BTC, ETH, SOL, XRP.
+**Updated Sun Nov 29, 10:20 PM CT.** Running since Tue Nov 10, 3:15 PM CT: 1833 windows, 41733 settled trades, 412 waiting for results. Coins: BTC, ETH, SOL, XRP.
 
 Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min window opens at the real Polymarket order-book price, with Polymarket's real fee, settled by Polymarket's official result.
 
@@ -13,16 +13,16 @@ Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min
 | value_ev5 | 3193 | 40.2 | 40.9 | $-1786.06 | -5.6% | $-786.06 | -2.7 | done | losing for real |
 | momentum_60m_0.30pct | 3376 | 48.8 | 49.1 | $-1893.83 | -5.6% | $-893.83 | -3.2 | done | losing for real |
 | trend_filter | 2416 | 48.3 | 50.2 | $-2224.49 | -9.2% | $-1224.49 | -4.6 | done | losing for real |
-| coinflip | 6056 | 50.2 | 49.8 | $-2339.82 | -3.9% | $-1339.82 | -3.0 | done | losing for real |
+| coinflip | 6057 | 50.2 | 49.8 | $-2349.82 | -3.9% | $-1349.82 | -3.0 | done | losing for real |
 | momentum_15m_0.10pct | 4069 | 49.3 | 50.3 | $-2408.68 | -5.9% | $-1408.68 | -3.8 | done | losing for real |
-| always_up | 6056 | 48.5 | 49.0 | $-3485.97 | -5.8% | $-2485.97 | -4.4 | done | losing for real |
-| momentum_5m_0.00pct | 6056 | 50.1 | 51.2 | $-3854.68 | -6.4% | $-2854.68 | -5.1 | done | losing for real |
+| always_up | 6057 | 48.5 | 49.0 | $-3495.97 | -5.8% | $-2495.97 | -4.4 | done | losing for real |
+| momentum_5m_0.00pct | 6057 | 50.1 | 51.2 | $-3842.59 | -6.3% | $-2842.59 | -5.1 | done | losing for real |
 
 ## By coin (all strategies)
 
 | Coin | Trades | Win % | Break-even % | P&L |
 |---|---|---|---|---|
-| BTC | 11710 | 47.9 | 48.4 | $-6562.11 |
+| BTC | 11713 | 47.9 | 48.4 | $-6570.02 |
 | ETH | 12710 | 47.9 | 47.4 | $-6330.38 |
 | SOL | 8627 | 48.3 | 48.4 | $-4336.33 |
 | XRP | 8683 | 48.1 | 48.2 | $-5247.90 |
