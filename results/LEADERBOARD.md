@@ -1,6 +1,6 @@
 # Paper trading leaderboard (FAKE money)
 
-**Updated Mon Nov 30, 6:05 AM CT.** Running since Tue Nov 10, 3:15 PM CT: 1864 windows, 42144 settled trades, 396 waiting for results. Coins: BTC, ETH, SOL, XRP.
+**Updated Mon Nov 30, 6:15 AM CT.** Running since Tue Nov 10, 3:15 PM CT: 1865 windows, 42147 settled trades, 415 waiting for results. Coins: BTC, ETH, SOL, XRP.
 
 Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min window opens at the real Polymarket order-book price, with Polymarket's real fee, settled by Polymarket's official result.
 
@@ -14,15 +14,15 @@ Each strategy: $1000 fake bankroll, $10 per trade, bought ~20s after each 15-min
 | momentum_60m_0.30pct | 3411 | 48.8 | 49.1 | $-1874.83 | -5.5% | $-874.83 | -3.2 | done | losing for real |
 | trend_filter | 2439 | 48.4 | 50.2 | $-2166.21 | -8.9% | $-1166.21 | -4.5 | done | losing for real |
 | momentum_15m_0.10pct | 4102 | 49.4 | 50.3 | $-2366.37 | -5.8% | $-1366.37 | -3.7 | done | losing for real |
-| coinflip | 6119 | 50.1 | 49.9 | $-2449.54 | -4.0% | $-1449.54 | -3.1 | done | losing for real |
-| always_up | 6119 | 48.4 | 49.0 | $-3569.20 | -5.8% | $-2569.20 | -4.5 | done | losing for real |
-| momentum_5m_0.00pct | 6119 | 50.2 | 51.2 | $-3759.61 | -6.1% | $-2759.61 | -4.9 | done | losing for real |
+| coinflip | 6120 | 50.1 | 49.9 | $-2459.54 | -4.0% | $-1459.54 | -3.2 | done | losing for real |
+| always_up | 6120 | 48.4 | 49.0 | $-3579.20 | -5.8% | $-2579.20 | -4.5 | done | losing for real |
+| momentum_5m_0.00pct | 6120 | 50.2 | 51.2 | $-3769.61 | -6.2% | $-2769.61 | -5.0 | done | losing for real |
 
 ## By coin (all strategies)
 
 | Coin | Trades | Win % | Break-even % | P&L |
 |---|---|---|---|---|
-| BTC | 11901 | 47.9 | 48.5 | $-6648.68 |
+| BTC | 11904 | 47.9 | 48.5 | $-6678.68 |
 | ETH | 12933 | 47.9 | 47.4 | $-6314.29 |
 | SOL | 8627 | 48.3 | 48.4 | $-4336.33 |
 | XRP | 8683 | 48.1 | 48.2 | $-5247.90 |
